@@ -1,0 +1,36 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.immo-spot/mcp",
+  "title": "Immo Spot MCP",
+  "description": "Données immobilières officielles françaises (DVF+, cadastre, DPE, risques, urbanisme) via MCP.",
+  "version": "1.0.0",
+  "websiteUrl": "https://immo-spot.com/mcp-server-data-immobilier",
+  "icons": [
+    {
+      "src": "https://immo-spot.com/images/logo-symbol-light.png",
+      "mimeType": "image/png",
+      "sizes": ["201x200"],
+      "theme": "light"
+    },
+    {
+      "src": "https://immo-spot.com/images/logo-symbol-dark.png",
+      "mimeType": "image/png",
+      "sizes": ["201x200"],
+      "theme": "dark"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://immo-spot.com/mcp/user",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer token Immo Spot (récupérable dans le tableau de bord après inscription, essai gratuit disponible)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

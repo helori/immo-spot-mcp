@@ -24,3 +24,10 @@ publish to the [official MCP registry](https://registry.modelcontextprotocol.io)
 
 All data stays traceable back to its official source agency: DGFiP/Cerema (DVF+), ADEME (DPE),
 IGN (cadastre), Géorisques (risks), and other French public administrations.
+
+
+## Smithery
+
+- Integrate this MCP server using Smithery : https://smithery.ai/servers/helori/immo-spot
+
+- Smithery usage : [![smithery badge](https://smithery.ai/badge/helori/immo-spot)](https://smithery.ai/servers/helori/immo-spot)
